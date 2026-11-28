@@ -1,0 +1,13 @@
+{
+  "name": "milkiyat",
+  "private": true,
+  "version": "2.0.0",
+  "scripts": {
+    "start": "node scripts/start.mjs",
+    "dev": "node scripts/start.mjs",
+    "build": "npm --prefix client run build",
+    "test": "npm --prefix server test",
+    "db:start": "node server/scripts/localdb.cjs",
+    "db:stop": "node server/scripts/localdb.cjs stop"
+  }
+}
