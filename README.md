@@ -4,6 +4,70 @@ Own a piece of Pakistan, tile by tile. A fractional real estate platform, built 
 
 > Demonstration only. Listings, balances and payouts are simulated. No real money moves.
 
+## Screenshots, step by step
+
+Taken from a local run with demo data. Property photos appear as placeholders in these images.
+
+### 1. Home page
+
+See the headline numbers, and drag the slider to see projected rent for an amount.
+
+![Home page](docs/screenshots/01-home.png)
+
+### 2. Browse properties
+
+Search, filter and sort the listings.
+
+![Browse properties](docs/screenshots/02-properties.png)
+
+### 3. Open a property
+
+Check the yield, price and funding, then enter how much to invest.
+
+![Open a property](docs/screenshots/03-property.png)
+
+### 4. Create an account
+
+The invite code is optional.
+
+![Create an account](docs/screenshots/04-signup.png)
+
+### 5. Log in
+
+Use your account, or press **Fill in the demo account**.
+
+![Log in](docs/screenshots/05-login.png)
+
+### 6. Verify your identity
+
+Upload a CNIC photo, or type the details by hand. Without verification you can invest up to $500 in total.
+
+![Verify your identity](docs/screenshots/06-verify.png)
+
+### 7. Track your money
+
+See portfolio value, rent received and your wallet.
+
+![Track your money](docs/screenshots/07-dashboard.png)
+
+### 8. Review your portfolio
+
+See how your shares are spread, and sell from the list.
+
+![Review your portfolio](docs/screenshots/08-portfolio.png)
+
+### 9. Project returns
+
+Change the numbers and compare property with a savings account.
+
+![Project returns](docs/screenshots/09-calculator.png)
+
+### 10. Admin overview
+
+Sign in with the admin account to review identity checks, messages and investments.
+
+![Admin overview](docs/screenshots/10-admin.png)
+
 ## Run it
 
 You need [Node.js](https://nodejs.org) 20 or newer. Nothing else.
